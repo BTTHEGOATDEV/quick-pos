@@ -1,0 +1,6 @@
+{
+  "name": "QuickPOS",
+  "description": "Modern retail Point-of-Sale terminal, inventory, customer loyalty, and business reporting application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
